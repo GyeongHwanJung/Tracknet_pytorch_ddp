@@ -1,0 +1,13 @@
+path: config/data.yaml
+model: tracknetv4n
+optimizer: adadelta
+lr: 0.99
+scheduler: exponentiallr
+batch_size: 5
+imgsz: [288, 512] # V1[640, 360] # V4[224, 224] # V3[288, 512]
+gamma: 0.1
+epochs: 100
+num_workers: 4
+sq: 3
+img_channel: 3
+project: tennis

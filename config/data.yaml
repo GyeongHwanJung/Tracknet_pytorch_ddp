@@ -1,0 +1,41 @@
+# YOLOv5 🚀 by Ultralytics, GPL-3.0 license
+# COCO 2017 dataset http://cocodataset.org
+# Example usage: python train.py --data coco.yaml
+# parent
+# ├── yolov5
+# └── datasets
+#     └── battle  ← downloads here
+
+
+# Train/val/test sets as 1) dir: path/to/imgs, 2) file: path/to/imgs.txt, or 3) list: [path/to/imgs1, path/to/imgs2, ..]
+path: ./dataset  # dataset root dir
+train:
+  - Professional/match1/images/game01
+  - Professional/match1/images/game02
+  - Professional/match1/images/game03
+  - Professional/match1/images/game04
+  - Professional/match1/images/game05
+  - Professional/match1/images/game06
+  - Professional/match1/images/game07
+  - Professional/match2/images/game01
+  - Professional/match2/images/game02
+  - Professional/match2/images/game03
+  - Professional/match2/images/game04
+  - Professional/match2/images/game05
+  - Professional/match2/images/game06
+  - Professional/match2/images/game07
+  - Professional/match2/images/game08
+  - Professional/match3/images/game01
+  - Professional/match3/images/game02
+  - Professional/match3/images/game03
+  - Professional/match3/images/game04
+  - Professional/match3/images/game05
+  - Professional/match3/images/game06
+
+val:
+  - Test/match1/images
+  # - Test/match2/images
+
+# Classes
+# nc: 3  # number of classes
+# names: ['mcar-0', 'mpeo-1', 'peo-2']
